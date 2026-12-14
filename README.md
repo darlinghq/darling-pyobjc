@@ -2,7 +2,7 @@
 
 ## Upstream URL
 
-https://github.com/apple-oss-distributions/pyobjc/tree/pyobjc-56.120.1
+https://github.com/apple-oss-distributions/pyobjc/tree/pyobjc-63
 
 ## Updating Source
 
